@@ -28,12 +28,7 @@
 }
 
 body {
-    font-family:
-        system-ui,
-        -apple-system,
-        'Segoe UI',
-        Roboto,
-        sans-serif;
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
     background: var(--bg);
     color: var(--fg);
     line-height: 1.5;
@@ -116,7 +111,7 @@ svg {
 }
 
 .summary span + span::before {
-    content: '\00b7';
+    content: "\00b7";
     margin-right: 0.75rem;
 }
 
